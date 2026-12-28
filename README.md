@@ -1,17 +1,22 @@
-# Hampus Andersson's CV and Cover Letters
+# Hampus Andersson — CV archive
 
-Welcome to my CV repository on GitHub. Here, you can find the current versions of my Curriculum Vitae (CV) and Cover Letters in both Swedish and English.
+**Software developer | Backend, full-stack & automation**
 
-## Swedish
+For my latest professional information, selected projects and résumé, please visit my personal portfolio:
 
-- [CV](Svenska/CV.md) ([PDF](Svenska/pdf/CV.pdf))
-- [Cover Letter](Svenska/Cover%20Letter.md) ([PDF](Svenska/pdf/Cover%20Letter.pdf))
+**[hampusandersson.dev](https://hampusandersson.dev)**
 
-## English
+I'm open to software-development opportunities, particularly backend and full-stack development, internal systems, integrations and workflow automation.
 
-- [CV](Engelska/CV.md) ([PDF](Engelska/pdf/CV.pdf))
-- [Cover Letter](Engelska/Cover%20Letter.md) ([PDF](Engelska/pdf/Cover%20Letter.pdf))
+## Current applications and contact
 
-Feel free to explore and download the CV and Cover Letter versions. If you have any questions or would like to get in touch, please don't hesitate to contact me.
+- [Portfolio and résumé](https://hampusandersson.dev)
+- [Contact](https://hampusandersson.dev/#contact)
+- [LinkedIn](https://www.linkedin.com/in/hampus-a-0957b9140)
+- [GitHub profile](https://github.com/HampusAndersson01)
 
-Thank you for visiting my CV repository!
+## Historical documents
+
+This repository preserves earlier Swedish and English versions of my CV and cover letters. They are retained for historical reference and are **not current application documents**.
+
+If you need an up-to-date or role-specific résumé, please get in touch through my portfolio.
